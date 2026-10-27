@@ -1,0 +1,25 @@
+{
+  "onset": {
+    "Description": "epoch start in the concatenated run",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "epoch length",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "movement code from Label.npy (0-3). The paper's movements are thumb flexion, index flexion, pinky flexion and multifinger grasp; the code-to-movement mapping is not stated in the release."
+  },
+  "sample": {
+    "Description": "0-based sample of the epoch start"
+  },
+  "movement_code": {
+    "Description": "Label.npy value"
+  },
+  "repetition": {
+    "Description": "repetition (block) 1-5 (axis 2 of Data.npy)"
+  },
+  "epoch_index": {
+    "Description": "1-based epoch in the run"
+  }
+}

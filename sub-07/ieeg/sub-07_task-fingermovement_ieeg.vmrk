@@ -1,0 +1,28 @@
+Brain Vision Data Exchange Marker File Version 1.0
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-07_task-fingermovement_ieeg.eeg
+
+[Marker Infos]
+; Mk<n>=<Type>,<Description>,<Position in data points>,<Size in data points>,<Channel number (0 = all)>
+Mk1=New Segment,,1,1,0
+Mk2=New Segment,,5001,1,0
+Mk3=New Segment,,10001,1,0
+Mk4=New Segment,,15001,1,0
+Mk5=New Segment,,20001,1,0
+Mk6=New Segment,,25001,1,0
+Mk7=New Segment,,30001,1,0
+Mk8=New Segment,,35001,1,0
+Mk9=New Segment,,40001,1,0
+Mk10=New Segment,,45001,1,0
+Mk11=New Segment,,50001,1,0
+Mk12=New Segment,,55001,1,0
+Mk13=New Segment,,60001,1,0
+Mk14=New Segment,,65001,1,0
+Mk15=New Segment,,70001,1,0
+Mk16=New Segment,,75001,1,0
+Mk17=New Segment,,80001,1,0
+Mk18=New Segment,,85001,1,0
+Mk19=New Segment,,90001,1,0
+Mk20=New Segment,,95001,1,0

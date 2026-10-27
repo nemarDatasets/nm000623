@@ -1,0 +1,17 @@
+{
+  "species": {
+    "Description": "species"
+  },
+  "group": {
+    "Description": "nMCG = glioma not infiltrating motor cortex; MCG = glioma infiltrating motor cortex (zenodo record: nMCG index 0,3,5,7; MCG 1,2,4,6)"
+  },
+  "source_index": {
+    "Description": "index along the first axis of Data.npy"
+  },
+  "n_channels": {
+    "Description": "channels"
+  },
+  "n_epochs": {
+    "Description": "epochs"
+  }
+}

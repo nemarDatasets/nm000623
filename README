@@ -1,0 +1,27 @@
+# Intraoperative hd-ECoG during finger movements (Wu et al. 2026, Science Advances)
+
+Source: zenodo record 20363751 (CC-BY-4.0), files Data.npy and Label.npy, paper doi:10.1126/sciadv.adx5564
+(West China Hospital, Sichuan University; awake craniotomy for glioma). 8 patients (4 with glioma
+infiltrating the motor cortex, MCG; 4 without, nMCG), one 8x8 grid (64 contacts) each.
+
+Task: cued thumb flexion, index flexion, pinky flexion and multifinger grasp, 5 repetitions each (20 epochs per patient).
+
+Preprocessing by the authors (paper, Methods): notch 50/100 Hz, FIR band-pass 4-140 Hz, global-mean interpolation of
+artefact channels, common average reference. The release stores the signal in 8 bands (broadband 4-140 Hz plus seven
+FIR sub-bands); only the broadband copy (band index 0) is written here. Values are symmetric around zero (voltage, not
+an envelope); units are not stated (channels.tsv units n/a; std about 50, consistent with microvolts).
+
+Sampling rate: not stated in the release; 500 Hz inferred from the spectral position of the authors' fixed band edges
+(see code/). Each epoch is 5000 samples = 10 s. The order of epochs in the run is the source array order
+(repetition-major); the true presentation order and the cue time inside each epoch are not given.
+Movement codes 0-3 come from Label.npy; their mapping to the four movements is not stated.
+
+Total epoch time 0.444 h (8 x 20 x 10 s).
+## Private NEMAR copy
+Private NEMAR copy of zenodo record 20363751 (doi:10.5281/zenodo.20363751), data of Wu Y. et al. (2026) 'Biophysically constrained learning from healthy neural priors improves motor decoding in pathological cortical networks', Science Advances, doi:10.1126/sciadv.adx5564: https://doi.org/10.5281/zenodo.20363751. Do not publish.
+Licence / terms: CC-BY-4.0 (zenodo record licence).
+Dates in `code/` and `sourcedata/` text (archive/converter stamps, not recording dates) have the day set to 01.
+
+## Who may use the data
+Access is limited to the depositor and this dataset's NEMAR collaborators. Everyone else should obtain the data from the source
+(https://doi.org/10.5281/zenodo.20363751).

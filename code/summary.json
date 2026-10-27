@@ -1,0 +1,17 @@
+{
+  "rt_all": true,
+  "n_runs_report": 8,
+  "hours_report": 0.4444444444444444,
+  "union_hours": null,
+  "new_subjects": null,
+  "new_union_hours": null,
+  "new_file_hours": null,
+  "n_subjects": 8,
+  "n_recordings": 8,
+  "recording_types": [
+    "epoched"
+  ],
+  "dropped_work_files": [],
+  "source_draft": "work/find9/lit/wu2026-ecog-glioma/bids_draft",
+  "staged_by": "harness/dep1027lit_stage.py"
+}

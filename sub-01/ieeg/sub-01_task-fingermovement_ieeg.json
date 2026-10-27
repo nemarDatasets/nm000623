@@ -1,0 +1,36 @@
+{
+  "TaskName": "fingermovement",
+  "TaskDescription": "Intraoperative (awake craniotomy) cued fine motor task: thumb flexion, index finger flexion, pinky finger flexion and a composite multifinger grasp, each 5 times; trial = 3 s execution, 3 s isometric hold, 2 s return, 3 s rest (Wu et al. 2026).",
+  "Instructions": "Follow the video cue on the screen.",
+  "SamplingFrequency": 500.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": {
+    "notch": {
+      "frequencies_hz": [
+        50,
+        100
+      ]
+    },
+    "bandpass_fir": {
+      "low_hz": 4,
+      "high_hz": 140
+    }
+  },
+  "RecordingType": "epoched",
+  "EpochLength": 10.0,
+  "RecordingDuration": 200.0,
+  "ECOGChannelCount": 64,
+  "SEEGChannelCount": 0,
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "iEEGReference": "common average (authors' preprocessing)",
+  "iEEGGround": "n/a",
+  "iEEGPlacementScheme": "one 8x8 platinum-iridium grid (2 mm contacts, 5 mm spacing) over motor cortex / tumour margin",
+  "ElectrodeManufacturer": "n/a",
+  "ElectricalStimulation": false,
+  "SubjectArtefactDescription": "20 discontinuous 10-s epochs concatenated in source array order (repetition-major, movement-minor); New Segment marker per epoch. Sampling rate inferred (500 Hz), not stated in the release."
+}

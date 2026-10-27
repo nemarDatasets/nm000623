@@ -1,0 +1,41 @@
+{
+  "Name": "Intraoperative high-density ECoG during finger movements in glioma patients (Wu et al. 2026, zenodo 20363751) - broadband epochs",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Yihan Wu",
+    "Tao Chang",
+    "Siliang Chen",
+    "Yuxin Quan",
+    "Qiang Sun",
+    "Marc M. Van Hulle",
+    "Yanhui Liu",
+    "Ning Jiang",
+    "Dario Farina",
+    "Yuan Yang",
+    "Qing Mao",
+    "Jiayuan He"
+  ],
+  "HowToAcknowledge": "Cite Wu Y. et al. (2026) Biophysically constrained learning from healthy neural priors improves motor decoding in pathological cortical networks, Science Advances, doi:10.1126/sciadv.adx5564, and the dataset doi:10.5281/zenodo.20363751.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.20363751",
+    "https://doi.org/10.1126/sciadv.adx5564"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.20363751"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "convert_wu.py",
+      "Description": "find9 literature lane; Data.npy band 0 -> one epoched BrainVision run per subject"
+    },
+    {
+      "Name": "dep1027lit_stage.py",
+      "Description": "Packaging of the find9 literature-lane BIDS conversion as a private NEMAR copy (README/licence text only; data files unchanged)."
+    }
+  ],
+  "Acknowledgements": "Private NEMAR copy of zenodo record 20363751 (doi:10.5281/zenodo.20363751), data of Wu Y. et al. (2026) 'Biophysically constrained learning from healthy neural priors improves motor decoding in pathological cortical networks', Science Advances, doi:10.1126/sciadv.adx5564. Not to be published."
+}
