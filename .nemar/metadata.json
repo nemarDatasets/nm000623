@@ -1,0 +1,184 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Yihan Wu": {
+      "orcid": "0000-0003-2856-3203",
+      "affiliations": [
+        {
+          "name": "National Clinical Research Center for Geriatric, West China Hospital of Sichuan University, Chengdu 610017, Sichuan, China."
+        },
+        {
+          "name": "Med-X Center for Manufacturing, Sichuan University, Chengdu 610017, Sichuan, China."
+        }
+      ]
+    },
+    "Tao Chang": {
+      "orcid": "0000-0001-9050-8032",
+      "affiliations": [
+        {
+          "name": "Department of Neurosurgery, West China Hospital of Sichuan University, No. 37 Guo Xue Xiang, Chengdu 610041, China."
+        }
+      ]
+    },
+    "Siliang Chen": {
+      "orcid": "0000-0001-9598-5882",
+      "affiliations": [
+        {
+          "name": "Department of Neurosurgery, West China Hospital of Sichuan University, No. 37 Guo Xue Xiang, Chengdu 610041, China."
+        }
+      ]
+    },
+    "Yuxin Quan": {
+      "orcid": "0009-0003-0421-2254",
+      "affiliations": [
+        {
+          "name": "Department of Neurosurgery, West China Hospital of Sichuan University, No. 37 Guo Xue Xiang, Chengdu 610041, China."
+        }
+      ]
+    },
+    "Qiang Sun": {
+      "orcid": "0000-0002-1125-4706",
+      "affiliations": [
+        {
+          "name": "Laboratory for Neuro- and Psychophysiology, Department of Neurosciences, KU Leuven, Leuven 3000, Belgium."
+        }
+      ]
+    },
+    "Marc M. Van Hulle": {
+      "orcid": "0000-0003-1060-7044",
+      "affiliations": [
+        {
+          "name": "Laboratory for Neuro- and Psychophysiology, Department of Neurosciences, KU Leuven, Leuven 3000, Belgium."
+        }
+      ]
+    },
+    "Yanhui Liu": {
+      "orcid": "0000-0002-3722-3334",
+      "affiliations": [
+        {
+          "name": "Department of Neurosurgery, West China Hospital of Sichuan University, No. 37 Guo Xue Xiang, Chengdu 610041, China."
+        }
+      ]
+    },
+    "Ning Jiang": {
+      "orcid": "0000-0003-1579-3114",
+      "affiliations": [
+        {
+          "name": "National Clinical Research Center for Geriatric, West China Hospital of Sichuan University, Chengdu 610017, Sichuan, China."
+        },
+        {
+          "name": "Med-X Center for Manufacturing, Sichuan University, Chengdu 610017, Sichuan, China."
+        }
+      ]
+    },
+    "Dario Farina": {
+      "orcid": "0000-0002-7883-2697",
+      "affiliations": [
+        {
+          "name": "Department of Bioengineering, Imperial College of Science, Technology and Medicine, London SW7 2AZ, UK."
+        }
+      ]
+    },
+    "Yuan Yang": {
+      "orcid": "0000-0002-5724-6541",
+      "affiliations": [
+        {
+          "name": "Department of Neurosurgery, West China Hospital of Sichuan University, No. 37 Guo Xue Xiang, Chengdu 610041, China."
+        }
+      ]
+    },
+    "Qing Mao": {
+      "orcid": "0000-0001-6227-0397",
+      "affiliations": [
+        {
+          "name": "Department of Neurosurgery, West China Hospital of Sichuan University, No. 37 Guo Xue Xiang, Chengdu 610041, China."
+        }
+      ]
+    },
+    "Jiayuan He": {
+      "orcid": "0000-0001-9915-2108",
+      "affiliations": [
+        {
+          "name": "National Clinical Research Center for Geriatric, West China Hospital of Sichuan University, Chengdu 610017, Sichuan, China."
+        },
+        {
+          "name": "Med-X Center for Manufacturing, Sichuan University, Chengdu 610017, Sichuan, China."
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.20363751",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1126/sciadv.adx5564",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000623",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000623",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Intraoperative high-density ECoG during finger movements in glioma patients (Wu et al. 2026, zenodo 20363751) - broadband epochs",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "195 MB (17 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Intraoperative high-density electrocorticography (8x8 grid, 64 contacts) recorded from eight patients undergoing awake craniotomy for glioma, four with tumors infiltrating motor cortex and four without. Patients performed cued thumb flexion, index flexion, pinky flexion and multifinger grasp, with five repetitions each, yielding 20 ten-second epochs per patient. This release contains the broadband (4-140 Hz) signal converted to BIDS from the original Zenodo deposit, supporting motor decoding studies in pathological cortical networks.",
+  "methods_description": "Intraoperative hd-ECoG was recorded with one 8x8 grid per patient during awake craniotomy at West China Hospital. The authors applied 50/100 Hz notch filtering, 4-140 Hz FIR band-pass filtering, global-mean interpolation of artefact channels and common average reference. Only the broadband copy of the eight-band release is included; the sampling rate (500 Hz) was inferred from the band edges.",
+  "keywords": [
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "ECoG"
+    },
+    {
+      "term": "Glioma",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005910"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "finger movements"
+    },
+    {
+      "term": "motor decoding"
+    },
+    {
+      "term": "awake craniotomy"
+    }
+  ],
+  "source_hash": "6168a6e078d57b8fae968fd35b514398686802b6603b0187a70116250696dad7"
+}
