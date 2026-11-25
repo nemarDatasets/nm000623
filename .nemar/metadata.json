@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Intraoperative high-density electrocorticography during finger movements",
+  "description": "Intraoperative high-density electrocorticography (8x8 grid, 64 contacts) recorded from 8 patients undergoing awake craniotomy for glioma at West China Hospital. Four patients had glioma infiltrating the motor cortex and four did not. Patients performed cued thumb flexion, index flexion, pinky flexion and multifinger grasp, with 5 repetitions each. The data support work on motor decoding in pathological cortical networks.",
+  "methods_description": "hd-ECoG was recorded with one 8x8 grid per patient during awake craniotomy. Each patient completed 20 cued epochs of 10 s. The authors preprocessed the signal with 50/100 Hz notch filtering, a 4-140 Hz FIR band-pass, global-mean interpolation of artefact channels, and common average reference. Only the broadband copy is included. The sampling rate (500 Hz) is inferred, not stated in the release.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Yihan Wu": {
       "orcid": "0000-0003-2856-3203",
@@ -108,6 +113,35 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "high-density ECoG"
+    },
+    {
+      "term": "finger movements"
+    },
+    {
+      "term": "Glioma",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005910"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "motor decoding"
+    },
+    {
+      "term": "awake craniotomy"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.20363751",
@@ -130,55 +164,23 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Intraoperative high-density electrocorticography during finger movements",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "195 MB (17 files)"
   ],
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".py",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Intraoperative high-density electrocorticography (8x8 grid, 64 contacts) recorded from eight patients undergoing awake craniotomy for glioma, four with tumors infiltrating motor cortex and four without. Patients performed cued thumb flexion, index flexion, pinky flexion and multifinger grasp, with five repetitions each, yielding 20 ten-second epochs per patient. This release contains the broadband (4-140 Hz) signal converted to BIDS from the original Zenodo deposit, supporting motor decoding studies in pathological cortical networks.",
-  "methods_description": "Intraoperative hd-ECoG was recorded with one 8x8 grid per patient during awake craniotomy at West China Hospital. The authors applied 50/100 Hz notch filtering, 4-140 Hz FIR band-pass filtering, global-mean interpolation of artefact channels and common average reference. Only the broadband copy of the eight-band release is included; the sampling rate (500 Hz) was inferred from the band edges.",
-  "keywords": [
-    {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
-    },
-    {
-      "term": "ECoG"
-    },
-    {
-      "term": "Glioma",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005910"
-    },
-    {
-      "term": "Motor Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
-    },
-    {
-      "term": "finger movements"
-    },
-    {
-      "term": "motor decoding"
-    },
-    {
-      "term": "awake craniotomy"
-    }
-  ],
-  "source_hash": "6168a6e078d57b8fae968fd35b514398686802b6603b0187a70116250696dad7"
+  "source_hash": "7b0a7da7ee941132b0fa6edb0817a6f6e0934308174ae87d4ad1c68e474b4952"
 }
