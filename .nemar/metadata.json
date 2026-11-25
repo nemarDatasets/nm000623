@@ -130,7 +130,7 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Intraoperative high-density ECoG during finger movements in glioma patients (Wu et al. 2026, zenodo 20363751) - broadband epochs",
+  "title": "Intraoperative high-density electrocorticography during finger movements",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "resource_type_general": "Dataset",
