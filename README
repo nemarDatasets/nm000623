@@ -17,6 +17,11 @@ Sampling rate: not stated in the release; 500 Hz inferred from the spectral posi
 Movement codes 0-3 come from Label.npy; their mapping to the four movements is not stated.
 
 Total epoch time 0.444 h (8 x 20 x 10 s).
+
+## Citation and contact
+
+Yihan Wu, Tao Chang, Siliang Chen, Yuxin Quan, Qiang Sun, Marc M. Van Hulle, Yanhui Liu, Ning Jiang, Dario Farina, Yuan Yang, Qing Mao, Jiayuan He. "Intraoperative hd-ECoG during finger movements (Wu et al. 2026, Science Advances)". https://doi.org/10.5281/zenodo.20363751. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source and provenance
 NEMAR BIDS release of zenodo record 20363751 (doi:10.5281/zenodo.20363751), data of Wu Y. et al. (2026) 'Biophysically constrained learning from healthy neural priors improves motor decoding in pathological cortical networks', Science Advances, doi:10.1126/sciadv.adx5564: https://doi.org/10.5281/zenodo.20363751.
 Licence / terms: CC-BY-4.0 (zenodo record licence).
@@ -28,3 +33,12 @@ Dates in `code/` and `sourcedata/` text (archive/converter stamps, not recording
 ## Ethics
 
 Institutional Review Board of West China Hospital, Sichuan University (approval no. 2023-1231); written informed consent; Declaration of Helsinki (Wu et al. 2026, Science Advances, doi:10.1126/sciadv.adx5564, PMC13693691).
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Institutional Review Board of West China Hospital, Sichuan University (approval no. 2023-1231); written informed consent; Declaration of Helsinki (Wu et al. 2026, Science Advances, doi:10.1126/sciadv.adx5564, PMC13693691)..
+
+## At a glance
+
+- 8 participant(s); task(s): fingermovement (conversion is signal-identical; details in Conversion below).
