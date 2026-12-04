@@ -3,7 +3,7 @@
   "pipeline_stage": "validated",
   "title": "Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks",
   "description": "Intraoperative high-density electrocorticography (8x8 grid, 64 contacts) recorded from 8 patients undergoing awake craniotomy for glioma at West China Hospital. Four patients had glioma infiltrating the motor cortex and four did not. Patients performed cued thumb flexion, index flexion, pinky flexion and multifinger grasp, with 5 repetitions each. The data support work on motor decoding in pathological cortical networks.",
-  "methods_description": "hd-ECoG was recorded with one 8x8 grid per patient during awake craniotomy. Each patient completed 20 cued epochs of 10 s. The authors preprocessed the signal with 50/100 Hz notch filtering, a 4-140 Hz FIR band-pass, global-mean interpolation of artefact channels, and common average reference. Only the broadband copy is included. The sampling rate (500 Hz) is inferred, not stated in the release.",
+  "methods_description": "Patients at West China Hospital performed cued finger movements (thumb flexion, index flexion, pinky flexion, multifinger grasp; 5 repetitions each) during awake craniotomy while 64-contact hd-ECoG was recorded. The authors applied 50/100 Hz notch filtering, 4-140 Hz FIR band-pass, global-mean interpolation of artefact channels and common average reference. Each epoch is 10 s (5000 samples, with a sampling rate of 500 Hz inferred).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -182,5 +182,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "7b0a7da7ee941132b0fa6edb0817a6f6e0934308174ae87d4ad1c68e474b4952"
+  "source_hash": "7c31e4c2c512b33e63073335c814dcacbb665c581c62dc561a5984354bc973c1"
 }
