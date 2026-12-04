@@ -1,5 +1,8 @@
 # Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks
 
+## What this dataset is
+
+BIDS (raw) iEEG dataset: Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks. This deposit contains 8 participant(s); 8 iEEG recording(s); task(s): fingermovement. Source record: https://doi.org/10.5281/zenodo.20363751.
 Source: zenodo record 20363751 (CC-BY-4.0), files Data.npy and Label.npy, paper doi:10.1126/sciadv.adx5564
 (West China Hospital, Sichuan University; awake craniotomy for glioma). 8 patients (4 with glioma
 infiltrating the motor cortex, MCG; 4 without, nMCG), one 8x8 grid (64 contacts) each.
