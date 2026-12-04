@@ -1,3 +1,7 @@
+1.0.4 2026-12-04
+  - Removed author surname from [Comment] headers across all 8 .vhdr files (verified MNE read-back 8/8).
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-12-04
   - Restored exact Zenodo 20363751 title in dataset_description.json Name, README H1/Citation, and .nemar/metadata.json title.
   - Separated data DOI (10.5281/zenodo.20363751) and article DOI (10.1126/sciadv.adx5564), removed private-copy wording from Acknowledgements, repaired false no-licence boilerplate, and added ## Conversion.

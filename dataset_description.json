@@ -38,7 +38,7 @@
     }
   ],
   "Acknowledgements": "Public NEMAR BIDS conversion of Zenodo record 20363751 (doi:10.5281/zenodo.20363751), accompanying Wu Y. et al. (2026) 'Biophysically constrained learning from healthy neural priors improves motor decoding in pathological cortical networks', Science Advances (doi:10.1126/sciadv.adx5564).",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "EthicsApprovals": [
     "Institutional Review Board of West China Hospital, Sichuan University (approval no. 2023-1231); written informed consent; Declaration of Helsinki (Wu et al. 2026, Science Advances, doi:10.1126/sciadv.adx5564, PMC13693691)."
   ]
