@@ -1,5 +1,5 @@
 {
-  "Name": "Intraoperative hd-ECoG during finger movements (Wu et al. 2026, Science Advances)",
+  "Name": "Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -37,8 +37,8 @@
       "Description": "Packaging of the find9 literature-lane BIDS conversion as a NEMAR deposit (README/licence text only; data files unchanged)."
     }
   ],
-  "Acknowledgements": "Private NEMAR copy of zenodo record 20363751 (doi:10.5281/zenodo.20363751), data of Wu Y. et al. (2026) 'Biophysically constrained learning from healthy neural priors improves motor decoding in pathological cortical networks', Science Advances, doi:10.1126/sciadv.adx5564. Not to be published.",
-  "Version": "1.0.2",
+  "Acknowledgements": "Public NEMAR BIDS conversion of Zenodo record 20363751 (doi:10.5281/zenodo.20363751), accompanying Wu Y. et al. (2026) 'Biophysically constrained learning from healthy neural priors improves motor decoding in pathological cortical networks', Science Advances (doi:10.1126/sciadv.adx5564).",
+  "Version": "1.0.3",
   "EthicsApprovals": [
     "Institutional Review Board of West China Hospital, Sichuan University (approval no. 2023-1231); written informed consent; Declaration of Helsinki (Wu et al. 2026, Science Advances, doi:10.1126/sciadv.adx5564, PMC13693691)."
   ]

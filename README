@@ -1,4 +1,4 @@
-# Intraoperative hd-ECoG during finger movements (Wu et al. 2026, Science Advances)
+# Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks
 
 Source: zenodo record 20363751 (CC-BY-4.0), files Data.npy and Label.npy, paper doi:10.1126/sciadv.adx5564
 (West China Hospital, Sichuan University; awake craniotomy for glioma). 8 patients (4 with glioma
@@ -20,10 +20,12 @@ Total epoch time 0.444 h (8 x 20 x 10 s).
 
 ## Citation and contact
 
-Yihan Wu, Tao Chang, Siliang Chen, Yuxin Quan, Qiang Sun, Marc M. Van Hulle, Yanhui Liu, Ning Jiang, Dario Farina, Yuan Yang, Qing Mao, Jiayuan He. "Intraoperative hd-ECoG during finger movements (Wu et al. 2026, Science Advances)". https://doi.org/10.5281/zenodo.20363751. This deposit is a signal-identical BIDS conversion of that release.
+Yihan Wu, Tao Chang, Siliang Chen, Yuxin Quan, Qiang Sun, Marc M. Van Hulle, Yanhui Liu, Ning Jiang, Dario Farina, Yuan Yang, Qing Mao, Jiayuan He. "Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks". https://doi.org/10.5281/zenodo.20363751 (associated article: https://doi.org/10.1126/sciadv.adx5564). This deposit is a signal-identical BIDS conversion of the intraoperative hd-ECoG finger-movement subset from that Zenodo release.
 
 ## Source and provenance
-NEMAR BIDS release of zenodo record 20363751 (doi:10.5281/zenodo.20363751), data of Wu Y. et al. (2026) 'Biophysically constrained learning from healthy neural priors improves motor decoding in pathological cortical networks', Science Advances, doi:10.1126/sciadv.adx5564: https://doi.org/10.5281/zenodo.20363751.
+- Data deposit: https://doi.org/10.5281/zenodo.20363751 (Zenodo record 20363751)
+- Associated article: https://doi.org/10.1126/sciadv.adx5564 (Wu Y. et al., 2026, *Science Advances*)
+- Subset packaged here: intraoperative high-density ECoG (64 contacts, 8 participants) broadband band index 0 from `Data.npy` and movement codes from `Label.npy`.
 Licence / terms: CC-BY-4.0 (zenodo record licence).
 Dates in `code/` and `sourcedata/` text (archive/converter stamps, not recording dates) have the day set to 01.
 
@@ -34,11 +36,15 @@ Dates in `code/` and `sourcedata/` text (archive/converter stamps, not recording
 
 Institutional Review Board of West China Hospital, Sichuan University (approval no. 2023-1231); written informed consent; Declaration of Helsinki (Wu et al. 2026, Science Advances, doi:10.1126/sciadv.adx5564, PMC13693691).
 
-## Licence and ethics status (2026-12-02)
+## Licence and ethics status (2026-12-04)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the CC-BY-4.0 licence stated by Zenodo 20363751).
 - Ethics approvals recorded in dataset_description.json: Institutional Review Board of West China Hospital, Sichuan University (approval no. 2023-1231); written informed consent; Declaration of Helsinki (Wu et al. 2026, Science Advances, doi:10.1126/sciadv.adx5564, PMC13693691)..
 
 ## At a glance
 
 - 8 participant(s); task(s): fingermovement (conversion is signal-identical; details in Conversion below).
+
+## Conversion
+
+Converted to BIDS iEEG (`DatasetType`: `raw`) via `convert_wu.py` from `Data.npy` (broadband 4–140 Hz, band index 0) and `Label.npy` into epoched BrainVision recordings (8 participants, 20 x 10 s epochs each, 500 Hz inferred sampling frequency) without altering the released signal arrays.

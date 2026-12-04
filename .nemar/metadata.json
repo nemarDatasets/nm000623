@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Intraoperative high-density electrocorticography during finger movements",
+  "title": "Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks",
   "description": "Intraoperative high-density electrocorticography (8x8 grid, 64 contacts) recorded from 8 patients undergoing awake craniotomy for glioma at West China Hospital. Four patients had glioma infiltrating the motor cortex and four did not. Patients performed cued thumb flexion, index flexion, pinky flexion and multifinger grasp, with 5 repetitions each. The data support work on motor decoding in pathological cortical networks.",
   "methods_description": "hd-ECoG was recorded with one 8x8 grid per patient during awake craniotomy. Each patient completed 20 cued epochs of 10 s. The authors preprocessed the signal with 50/100 Hz notch filtering, a 4-140 Hz FIR band-pass, global-mean interpolation of artefact channels, and common average reference. Only the broadband copy is included. The sampling rate (500 Hz) is inferred, not stated in the release.",
   "license": "CC-BY-4.0",
