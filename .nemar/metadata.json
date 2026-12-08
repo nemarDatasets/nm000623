@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks",
-  "description": "Intraoperative high-density electrocorticography (64-contact, 8x8 grid) recorded during awake craniotomy for glioma at West China Hospital. Eight patients, four with glioma infiltrating the motor cortex and four without, performed cued thumb flexion, index flexion, pinky flexion and multifinger grasp. The dataset supports research on motor decoding in pathological cortical networks using biophysically constrained learning from healthy neural priors.",
-  "methods_description": "Eight patients undergoing awake craniotomy were recorded with one 8x8 hd-ECoG grid each. Each patient performed 5 repetitions of four cued movements, giving 20 epochs of 10 s per patient. The authors applied a 50/100 Hz notch filter, FIR band-pass filtering at 4-140 Hz, global-mean interpolation of artefact channels, and common average referencing. The BIDS conversion retains the broadband signal, with a sampling rate of 500 Hz inferred.",
+  "description": "Intraoperative high-density electrocorticography (64-contact, 8x8 grid) recorded during awake craniotomy for glioma at West China Hospital. Eight patients, four with glioma infiltrating the motor cortex and four without, performed cued thumb, index and pinky flexion and multifinger grasp. The data accompany a study of biophysically constrained learning from healthy neural priors to improve motor decoding in pathological cortical networks.",
+  "methods_description": "Intraoperative hd-ECoG was recorded with one 8x8 grid per patient during cued finger movements (thumb flexion, index flexion, pinky flexion, multifinger grasp), 5 repetitions each, giving 20 epochs of 10 s per patient. The authors applied 50/100 Hz notch filtering, 4-140 Hz FIR band-pass, global-mean interpolation of artefact channels and common average reference. The broadband signal is stored as epoched BrainVision files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -134,10 +134,10 @@
       "term": "finger movement"
     },
     {
-      "term": "awake craniotomy"
+      "term": "brain-computer interface"
     },
     {
-      "term": "brain-computer interface"
+      "term": "awake craniotomy"
     }
   ],
   "related_identifiers": [
