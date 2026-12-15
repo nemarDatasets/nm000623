@@ -2,29 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks",
-  "description": "Intraoperative high-density electrocorticography (64-contact, 8x8 grid) recorded during awake craniotomy for glioma at West China Hospital. Eight patients, four with glioma infiltrating the motor cortex and four without, performed cued thumb, index and pinky flexion and multifinger grasp. The data accompany a study of biophysically constrained learning from healthy neural priors to improve motor decoding in pathological cortical networks.",
-  "methods_description": "Intraoperative hd-ECoG was recorded with one 8x8 grid per patient during cued finger movements (thumb flexion, index flexion, pinky flexion, multifinger grasp), 5 repetitions each, giving 20 epochs of 10 s per patient. The authors applied 50/100 Hz notch filtering, 4-140 Hz FIR band-pass, global-mean interpolation of artefact channels and common average reference. The broadband signal is stored as epoched BrainVision files.",
+  "description": "Intraoperative high-density electrocorticography (64-contact grid) recorded during awake craniotomy for glioma at West China Hospital. Eight patients, four with glioma infiltrating motor cortex and four without, performed cued thumb, index and pinky flexion and multifinger grasp. The dataset accompanies a study on biophysically constrained learning from healthy neural priors to improve motor decoding in pathological cortical networks.",
+  "methods_description": "8x8 ECoG grids (64 contacts) were recorded intraoperatively during awake craniotomy. Each patient performed 5 repetitions of four cued finger movements, giving 20 ten-second epochs. The authors preprocessed the signals with 50/100 Hz notch filtering, 4-140 Hz FIR band-pass, interpolation of artefact channels, and common average reference. Only the broadband copy is included in this BIDS conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "iEEG Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "sizes": [
-    "195.3 MB (25 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".md",
-    ".py",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "source_hash": "94756c67e86cd844f1765716b46885b6e0a5f90c0a9e0a78835db213b9aecf1b",
   "authors": {
     "Yihan Wu": {
       "orcid": "0000-0003-2856-3203",
@@ -153,10 +134,10 @@
       "term": "finger movement"
     },
     {
-      "term": "brain-computer interface"
+      "term": "awake craniotomy"
     },
     {
-      "term": "awake craniotomy"
+      "term": "brain-computer interface"
     }
   ],
   "related_identifiers": [
@@ -180,5 +161,24 @@
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     }
-  ]
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "195 MB (25 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "182c66678e43686606d3042a000ce436896ba13eb04c2fbf29c2082e583e14f8"
 }
