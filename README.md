@@ -30,7 +30,7 @@ Yihan Wu, Tao Chang, Siliang Chen, Yuxin Quan, Qiang Sun, Marc M. Van Hulle, Yan
 - Associated article: https://doi.org/10.1126/sciadv.adx5564 (Wu Y. et al., 2026, *Science Advances*)
 - Subset packaged here: intraoperative high-density ECoG (64 contacts, 8 participants) broadband band index 0 from `Data.npy` and movement codes from `Label.npy`.
 Licence / terms: CC-BY-4.0 (zenodo record licence).
-Dates in `code/` and `sourcedata/` text (archive/converter stamps, not recording dates) have the day set to 01.
+Dates in `code/` text (archive/converter stamps, not recording dates) have the day set to 01.
 
 ## Who may use the data
 (https://doi.org/10.5281/zenodo.20363751).
@@ -51,3 +51,10 @@ Institutional Review Board of West China Hospital, Sichuan University (approval 
 ## Conversion
 
 Converted to BIDS iEEG (`DatasetType`: `raw`) via `convert_wu.py` from `Data.npy` (broadband 4–140 Hz, band index 0) and `Label.npy` into epoched BrainVision recordings (8 participants, 20 x 10 s epochs each, 500 Hz inferred sampling frequency) without altering the released signal arrays.
+
+## Directory layout
+
+- Root files: `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-fingermovement_events.json`.
+- `sub-01/`..`sub-08/ieeg/`: 8 subject directories containing 8 epoched BrainVision iEEG recordings (`*_task-fingermovement_ieeg.eeg/.vhdr/.vmrk`, 64 channels per recording at 500 Hz, with empty `[Comment]` headers) and per-file `*_ieeg.json`, `*_channels.tsv`, `*_events.tsv`, `*_electrodes.tsv`, and `*_coordsystem.json`.
+- `code/`: Conversion and inspection scripts (`convert_wu.py`, `probe_wu.py`, `README.md`, `PATHS.md`, `summary.json`).
+- `derivatives/neuralreport/`: 4-file NeuralReport quality-control summary (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """find9 lit lane: Wu et al. 2026 Sci Adv (doi:10.1126/sciadv.adx5564) zenodo 20363751 -> private BIDS-iEEG draft.
-Run INSIDE a Voyager Job. NO upload.
+Run INSIDE a batch processing. NO upload.
 
 Source Data.npy float64 (8 subjects, 8 filter bands, 5 repetitions, 4 movements, 64 channels, 5000 samples); Label.npy
 (8,8,5,4) = movement code 0..3 (equal to the last index). Band index 0 is the broadband (4-140 Hz) signal; 1..7 are the
@@ -15,8 +15,8 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bv import wtsv, wjson, write_brainvision, signal_test
 
-R = "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261001"
-D = f"{R}/work/find9/lit/wu2026-ecog-glioma"
+R = "<PATH_TO_DATA>"
+D = f"{R}<PATH_TO_DATA>/lit/wu2026-ecog-glioma"
 SRC = f"{D}/files/Data.npy"
 OUT = f"{D}/bids_draft"
 FS = 500.0
@@ -81,7 +81,7 @@ def main():
         "sample": {"Description": "0-based sample of the epoch start"}, "movement_code": {"Description": "Label.npy value"},
         "repetition": {"Description": "repetition (block) 1-5 (axis 2 of Data.npy)"}, "epoch_index": {"Description": "1-based epoch in the run"}})
     wjson(f"{OUT}/dataset_description.json", {
-        "Name": "Intraoperative high-density ECoG during finger movements in glioma patients (Wu et al. 2026, zenodo 20363751) - broadband epochs",
+        "Name": "Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks",
         "BIDSVersion": "1.10.0", "DatasetType": "raw", "License": "CC-BY-4.0",
         "Authors": ["Yihan Wu", "Tao Chang", "Siliang Chen", "Yuxin Quan", "Qiang Sun", "Marc M. Van Hulle", "Yanhui Liu", "Ning Jiang", "Dario Farina", "Yuan Yang", "Qing Mao", "Jiayuan He"],
         "HowToAcknowledge": "Cite Wu Y. et al. (2026) Biophysically constrained learning from healthy neural priors improves motor decoding in pathological cortical networks, Science Advances, doi:10.1126/sciadv.adx5564, and the dataset doi:10.5281/zenodo.20363751.",
