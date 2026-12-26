@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks",
-  "description": "Derivative BIDS iEEG dataset of intraoperative high-density electrocorticography recorded during a cued finger-movement task in 8 glioma patients undergoing awake craniotomy. Four patients had glioma infiltrating the motor cortex and four did not. The recordings are preprocessed (filtered, re-referenced, epoched) and accompany a study on biophysically constrained learning from healthy neural priors for motor decoding in pathological cortical networks.",
-  "methods_description": "Intraoperative ECoG was recorded with an 8x8 platinum-iridium grid (2 mm contacts, 5 mm spacing) at West China Hospital during awake craniotomy. Patients performed cued thumb, index, pinky flexion or multifinger grasp, 5 repetitions each. The authors applied 50/100 Hz notch filtering, 4-140 Hz band-pass filtering, interpolation of artifact-contaminated channels, common average reference, and 10 s epoching. The data were converted to BrainVision format.",
+  "description": "Intraoperative high-density electrocorticography (ECoG) recorded during a cued finger-movement task in 8 glioma patients undergoing awake craniotomy at West China Hospital. Four patients had glioma infiltrating the motor cortex and four did not. The data are the authors' preprocessed, epoched broadband (4-140 Hz) recordings, converted to BIDS iEEG format. They accompany a study on biophysically constrained learning from healthy neural priors to improve motor decoding in pathological cortical networks.",
+  "methods_description": "Intraoperative ECoG was recorded with 8 x 8 platinum-iridium grids (2 mm contacts, 5 mm spacing) during awake craniotomy. Patients followed visual cues to perform thumb flexion, index finger flexion, pinky finger flexion or a multifinger grasp, with 5 repetitions each. The authors applied 50/100 Hz notch filtering, a 4-140 Hz band-pass, global-mean interpolation of artifact-contaminated channels and common average referencing, then segmented the signals into 10 s epochs. The sampling rate of 500 Hz was inferred from the filter band edges.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -40,13 +40,12 @@
   },
   "keywords": [
     {
-      "term": "electrocorticography"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "iEEG"
-    },
-    {
-      "term": "motor decoding"
     },
     {
       "term": "Glioma",
@@ -54,10 +53,18 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D005910"
     },
     {
+      "term": "motor decoding"
+    },
+    {
       "term": "finger movement"
     },
     {
       "term": "awake craniotomy"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     }
   ],
   "related_identifiers": [
@@ -101,5 +108,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e5d71aaecc5cbfd18be511afea4de7c587af1bc2100fd8dc8672834af5d12565"
+  "source_hash": "55bffcc0d8d8bf9b7952d516b3c7f5d3bdee9ee182df0ce395e4507c5d0553c0"
 }
