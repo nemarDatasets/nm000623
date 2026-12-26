@@ -1,20 +1,11 @@
 {
   "Name": "Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Yihan Wu",
-    "Tao Chang",
-    "Siliang Chen",
-    "Yuxin Quan",
-    "Qiang Sun",
-    "Marc M. Van Hulle",
-    "Yanhui Liu",
-    "Ning Jiang",
-    "Dario Farina",
     "Yuan Yang",
-    "Qing Mao",
     "Jiayuan He"
   ],
   "HowToAcknowledge": "Cite Wu Y. et al. (2026) Biophysically constrained learning from healthy neural priors improves motor decoding in pathological cortical networks, Science Advances, doi:10.1126/sciadv.adx5564, and the dataset doi:10.5281/zenodo.20363751.",
@@ -31,17 +22,17 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "convert_wu.py",
-      "Description": "find9 literature lane; Data.npy band 0 -> one epoched BrainVision run per subject"
+      "Name": "Upstream preprocessing (Wu et al. 2026)",
+      "Description": "Applied by the authors before release: 50/100 Hz notch, 4-140 Hz FIR band-pass, global-mean interpolation of artifact-contaminated channels, common average reference, segmentation into 10 s epochs."
     },
     {
-      "Name": "dep1027lit_stage.py",
-      "Description": "Packaging of the find9 literature-lane BIDS conversion as a NEMAR deposit (README/licence text only; data files unchanged)."
+      "Name": "convert_wu.py",
+      "Description": "BIDS conversion: band index 0 (4-140 Hz) of Data.npy written as one epoched BrainVision run per participant (float64 to float32); no further signal processing."
     }
   ],
-  "Acknowledgements": "Public NEMAR BIDS conversion of Zenodo record 20363751 (doi:10.5281/zenodo.20363751), accompanying Wu Y. et al. (2026) 'Biophysically constrained learning from healthy neural priors improves motor decoding in pathological cortical networks', Science Advances (doi:10.1126/sciadv.adx5564).",
-  "Version": "1.0.8",
+  "Acknowledgements": "BIDS conversion of Zenodo record 20363751 (doi:10.5281/zenodo.20363751), which accompanies Wu Y. et al. (2026), Science Advances (doi:10.1126/sciadv.adx5564).",
+  "Version": "1.0.9",
   "EthicsApprovals": [
-    "Institutional Review Board of West China Hospital, Sichuan University (approval no. 2023-1231); written informed consent; Declaration of Helsinki (Wu et al. 2026, Science Advances, doi:10.1126/sciadv.adx5564, PMC13693691)."
+    "This study was conducted in strict accordance with the Declaration of Helsinki and was approved by the Institutional Review Board of West China Hospital, Sichuan University (approval no. 2023-1231). All participants provided written informed consent before enrollment."
   ]
 }

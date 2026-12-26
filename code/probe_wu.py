@@ -1,9 +1,9 @@
 """Wu 2026 (zenodo 20363751) Data.npy (8,8,5,4,64,5000) probe: per index of dim 1, spectral band occupancy (in FFT bins),
 mean/std/frac_pos/skew; infer sampling rate from band edges if dim1 = 8 filter bands (theta..broadband). Labels table."""
 import numpy as np, json
-R = "<PATH_TO_DATA>"
-a = np.load(f"{R}<PATH_TO_DATA>/lit/wu2026-ecog-glioma/files/Data.npy", mmap_mode="r")
-lab = np.load(f"{R}<PATH_TO_DATA>/lit/wu2026-ecog-glioma/files/Label.npy")
+D = "<PATH_TO_DATA>"
+a = np.load(f"{D}/files/Data.npy", mmap_mode="r")
+lab = np.load(f"{D}/files/Label.npy")
 print("label unique", np.unique(lab).tolist())
 print("label[0,0]", lab[0, 0].tolist()); print("label[0,:,0,0]", lab[0, :, 0, 0].tolist()); print("label[:,0,0,0]", lab[:, 0, 0, 0].tolist())
 N = a.shape[-1]

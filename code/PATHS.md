@@ -1,11 +1,3 @@
-# Absolute paths in `code/` (close-out, 3 Nov 2026)
+# Path placeholder
 
-The conversion scripts were run on Voyager (SDSC) inside Kubernetes Jobs and keep the paths of that environment. They are listed here instead of being edited, so the scripts stay exactly as run. To re-run a script, replace each path with the location named in the last column.
-
-| file | line | path as written | what it is / what to use |
-|---|---|---|---|
-| `code/convert_wu.py` | 18 | `<PATH_TO_DATA> | earlier campaign root on Voyager (no longer exists); read it as your working directory |
-| `code/convert_wu.py` | 19 | `<PATH_TO_DATA>/lit/wu2026-ecog-glioma` | scratch directory inside the Kubernetes Job (emptyDir); any temporary directory works |
-| `code/probe_wu.py` | 4 | `<PATH_TO_DATA> | earlier campaign root on Voyager (no longer exists); read it as your working directory |
-| `code/probe_wu.py` | 5 | `<PATH_TO_DATA>/lit/wu2026-ecog-glioma/files/Data.npy` | scratch directory inside the Kubernetes Job (emptyDir); any temporary directory works |
-| `code/probe_wu.py` | 6 | `<PATH_TO_DATA>/lit/wu2026-ecog-glioma/files/Label.npy` | scratch directory inside the Kubernetes Job (emptyDir); any temporary directory works |
+`convert_wu.py` and `probe_wu.py` use `<PATH_TO_DATA>` for a local working directory. Put the Zenodo files `Data.npy` and `Label.npy` in its `files/` subdirectory; `convert_wu.py` writes to `bids_draft/` in the same directory.

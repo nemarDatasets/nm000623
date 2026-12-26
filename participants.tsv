@@ -1,9 +1,9 @@
-participant_id	species	group	source_index	n_channels	n_epochs
-sub-01	homo sapiens	nMCG	0	64	20
-sub-02	homo sapiens	MCG	1	64	20
-sub-03	homo sapiens	MCG	2	64	20
-sub-04	homo sapiens	nMCG	3	64	20
-sub-05	homo sapiens	MCG	4	64	20
-sub-06	homo sapiens	nMCG	5	64	20
-sub-07	homo sapiens	MCG	6	64	20
-sub-08	homo sapiens	nMCG	7	64	20
+participant_id	species	group	n_channels	n_epochs
+sub-01	homo sapiens	nMCG	64	20
+sub-02	homo sapiens	MCG	64	20
+sub-03	homo sapiens	MCG	64	20
+sub-04	homo sapiens	nMCG	64	20
+sub-05	homo sapiens	MCG	64	20
+sub-06	homo sapiens	nMCG	64	20
+sub-07	homo sapiens	MCG	64	20
+sub-08	homo sapiens	nMCG	64	20

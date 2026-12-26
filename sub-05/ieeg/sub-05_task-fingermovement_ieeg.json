@@ -1,7 +1,6 @@
 {
   "TaskName": "fingermovement",
   "TaskDescription": "Intraoperative (awake craniotomy) cued fine motor task: thumb flexion, index finger flexion, pinky finger flexion and a composite multifinger grasp, each 5 times; trial = 3 s execution, 3 s isometric hold, 2 s return, 3 s rest (Wu et al. 2026).",
-  "Instructions": "Follow the video cue on the screen.",
   "SamplingFrequency": 500.0,
   "PowerLineFrequency": 50,
   "SoftwareFilters": {

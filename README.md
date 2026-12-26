@@ -1,60 +1,55 @@
 # Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks
 
-## What this dataset is
+This is a derivative (preprocessed) BIDS iEEG dataset: the authors filtered, re-referenced and epoched the signals before release. It contains 8 participants and 8 recordings (one per participant, 64 channels, 500 Hz, 0.444 h in total) of intraoperative high-density electrocorticography (ECoG) during a cued finger-movement task (`task-fingermovement`).
 
-BIDS (raw) iEEG dataset: Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks. This deposit contains 8 participant(s); 8 iEEG recording(s); task(s): fingermovement. Source record: https://doi.org/10.5281/zenodo.20363751.
-Source: zenodo record 20363751 (CC-BY-4.0), files Data.npy and Label.npy, paper doi:10.1126/sciadv.adx5564
-(West China Hospital, Sichuan University; awake craniotomy for glioma). 8 patients (4 with glioma
-infiltrating the motor cortex, MCG; 4 without, nMCG), one 8x8 grid (64 contacts) each.
+The recordings were made at West China Hospital, Sichuan University, during awake craniotomy for glioma. In 4 patients the glioma infiltrated the motor cortex (group `MCG`); in the other 4 it did not (`nMCG`).
 
-Task: cued thumb flexion, index flexion, pinky flexion and multifinger grasp, 5 repetitions each (20 epochs per patient).
+## Source
 
-Preprocessing by the authors (paper, Methods): notch 50/100 Hz, FIR band-pass 4-140 Hz, global-mean interpolation of
-artefact channels, common average reference. The release stores the signal in 8 bands (broadband 4-140 Hz plus seven
-FIR sub-bands); only the broadband copy (band index 0) is written here. Values are symmetric around zero (voltage, not
-an envelope); units are not stated (channels.tsv units n/a; std about 50, consistent with microvolts).
+- Data: Zenodo record 20363751, published 2026-05-24, https://doi.org/10.5281/zenodo.20363751 (https://zenodo.org/records/20363751)
+- Article: Wu Y. et al. (2026), "Biophysically constrained learning from healthy neural priors improves motor decoding in pathological cortical networks", *Science Advances*, https://doi.org/10.1126/sciadv.adx5564
 
-Sampling rate: not stated in the release; 500 Hz inferred from the spectral position of the authors' fixed band edges
-(see code/). Each epoch is 5000 samples = 10 s. The order of epochs in the run is the source array order
-(repetition-major); the true presentation order and the cue time inside each epoch are not given.
-Movement codes 0-3 come from Label.npy; their mapping to the four movements is not stated.
+## Scope
 
-Total epoch time 0.444 h (8 x 20 x 10 s).
+The Zenodo record holds four files: `Data.npy`, `Label.npy`, `maskedEEGNet.py` and `train_test.py`. `Data.npy` contains all 8 participants in 8 frequency bands: one broadband copy (4-140 Hz) and seven narrower sub-bands. Only the broadband copy, with the movement codes from `Label.npy`, is converted here. The seven sub-band copies and the two model scripts are not included.
 
-## Citation and contact
+## Task
 
-Yihan Wu, Tao Chang, Siliang Chen, Yuxin Quan, Qiang Sun, Marc M. Van Hulle, Yanhui Liu, Ning Jiang, Dario Farina, Yuan Yang, Qing Mao, Jiayuan He. "Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks". https://doi.org/10.5281/zenodo.20363751 (associated article: https://doi.org/10.1126/sciadv.adx5564). This deposit is a signal-identical BIDS conversion of the intraoperative hd-ECoG finger-movement subset from that Zenodo release.
+Patients followed visual cues to perform thumb flexion, index finger flexion, pinky finger flexion or a multifinger grasp, 5 repetitions each (20 epochs per participant). In the article a trial is 3 s of execution, 3 s of isometric hold, 2 s of recovery and 3 s of rest.
 
-## Source and provenance
-- Data deposit: https://doi.org/10.5281/zenodo.20363751 (Zenodo record 20363751)
-- Associated article: https://doi.org/10.1126/sciadv.adx5564 (Wu Y. et al., 2026, *Science Advances*)
-- Subset packaged here: intraoperative high-density ECoG (64 contacts, 8 participants) broadband band index 0 from `Data.npy` and movement codes from `Label.npy`.
-Licence / terms: CC-BY-4.0 (zenodo record licence).
-Dates in `code/` text (archive/converter stamps, not recording dates) have the day set to 01.
+`trial_type` in the events files is `movement_0` to `movement_3`, the code in `Label.npy`. The release does not say which code is which movement.
 
-## Who may use the data
-(https://doi.org/10.5281/zenodo.20363751).
+## Preprocessing and recording details
 
-## Ethics
-
-Institutional Review Board of West China Hospital, Sichuan University (approval no. 2023-1231); written informed consent; Declaration of Helsinki (Wu et al. 2026, Science Advances, doi:10.1126/sciadv.adx5564, PMC13693691).
-
-## Licence and ethics status (2026-12-04)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the CC-BY-4.0 licence stated by Zenodo 20363751).
-- Ethics approvals recorded in dataset_description.json: Institutional Review Board of West China Hospital, Sichuan University (approval no. 2023-1231); written informed consent; Declaration of Helsinki (Wu et al. 2026, Science Advances, doi:10.1126/sciadv.adx5564, PMC13693691)..
-
-## At a glance
-
-- 8 participant(s); task(s): fingermovement (conversion is signal-identical; details in Conversion below).
+- Applied by the authors: notch filter at 50 and 100 Hz, 4-140 Hz band-pass, global-mean interpolation of artifact-contaminated channels, common average reference.
+- The interpolated channels are not identified in the release, so `status` is `good` for every channel and does not mark them.
+- Electrodes: 8 x 8 platinum-iridium grid, 2 mm contacts, 5 mm spacing. For patients with several grids the authors selected one. Contact coordinates are not released.
+- Sampling rate: neither the acquisition rate nor the rate of the deposited arrays is stated. The 500 Hz used here is inferred from where the authors' filter band edges fall in the spectrum (`code/probe_wu.py`).
+- Units are not stated, so `units` is `n/a` in the channels files.
+- Each epoch has 5000 samples (10 s at 500 Hz). Epochs are concatenated in the array order of the release; the original presentation order and the cue time within an epoch are not given.
 
 ## Conversion
 
-Converted to BIDS iEEG (`DatasetType`: `raw`) via `convert_wu.py` from `Data.npy` (broadband 4–140 Hz, band index 0) and `Label.npy` into epoched BrainVision recordings (8 participants, 20 x 10 s epochs each, 500 Hz inferred sampling frequency) without altering the released signal arrays.
+`code/convert_wu.py` wrote the arrays to BrainVision files, one epoched run per participant. Values were converted from 64-bit to 32-bit floating point; no filtering, resampling or scaling was applied.
+
+## Ethics
+
+From the article (Materials and Methods, "Ethics statement and participants"):
+
+> This study was conducted in strict accordance with the Declaration of Helsinki and was approved by the Institutional Review Board of West China Hospital, Sichuan University (approval no. 2023-1231). All participants provided written informed consent before enrollment.
+
+## License
+
+CC-BY-4.0, as stated in the Zenodo record. See `LICENSE`.
+
+## Citation
+
+Yihan Wu, Yuan Yang, Jiayuan He (2026). "Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks". Zenodo. https://doi.org/10.5281/zenodo.20363751
+
+`Authors` lists the three creators registered for the Zenodo record; the article has 12 authors. Please also cite the article.
 
 ## Directory layout
 
-- Root files: `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-fingermovement_events.json`.
-- `sub-01/`..`sub-08/ieeg/`: 8 subject directories containing 8 epoched BrainVision iEEG recordings (`*_task-fingermovement_ieeg.eeg/.vhdr/.vmrk`, 64 channels per recording at 500 Hz, with empty `[Comment]` headers) and per-file `*_ieeg.json`, `*_channels.tsv`, `*_events.tsv`, `*_electrodes.tsv`, and `*_coordsystem.json`.
-- `code/`: Conversion and inspection scripts (`convert_wu.py`, `probe_wu.py`, `README.md`, `PATHS.md`, `summary.json`).
-- `derivatives/neuralreport/`: 4-file NeuralReport quality-control summary (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
+- `sub-01/` to `sub-08/`: one BrainVision recording each (`.eeg`, `.vhdr`, `.vmrk`) with its sidecar, channels, events, electrodes and coordinate system files.
+- `code/`: conversion scripts.
+- `derivatives/neuralreport/`: automated quality-control summary.

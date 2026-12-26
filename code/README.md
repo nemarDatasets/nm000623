@@ -1,17 +1,9 @@
 # Conversion code
 
-## Shipped helpers and provenance (close-out, 3 Nov 2026)
+- `convert_wu.py`: writes the BIDS recordings from `Data.npy` and `Label.npy`.
+- `bv.py`: TSV, JSON and BrainVision writers imported by `convert_wu.py`.
+- `probe_wu.py`: spectral probe of the 8 released bands, used to identify the broadband copy and to infer the sampling rate.
+- `summary.json`: counts and duration of the converted recordings.
 
-Conversion scripts: `code/convert_wu.py`.
-
-Files added in this commit, copied byte-identically from the campaign harness (no code was edited; origin paths: `W` = `<PATH_TO_DATA> on Voyager, `P` = `projects/ieeg-nemar-handoff` in the campaign workspace):
-
-| file | origin | sha256 | why |
-|---|---|---|---|
-| `code/bv.py` | `P/harness/unlock400/bv.py` | `40ee433c415267d39a69f4a99f032431d5c40d9c5c24fe06791de55144ef515b` | imported by `code/convert_wu.py` |
-
-The helper copies are the harness versions as of 3 Nov 2026. A helper may have been edited after this dataset was converted; the dataset files, not a re-run, are the reference.
-
-Third-party Python packages imported (not shipped): `numpy`. Every other import resolves to the Python standard library or to a file in this `code/` folder.
-
-The scripts contain absolute paths of the conversion environment; `PATHS.md` lists each one and what to use instead. The scripts themselves are unchanged.
+Requires Python 3 and `numpy`. Set the `<PATH_TO_DATA>` placeholder first (see `PATHS.md`).
+The scripts were edited after the conversion to replace local paths and to match later metadata corrections; the signal processing is unchanged.
