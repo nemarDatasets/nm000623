@@ -22,7 +22,7 @@ Patients followed visual cues to perform thumb flexion, index finger flexion, pi
 ## Preprocessing and recording details
 
 - Applied by the authors: notch filter at 50 and 100 Hz, 4-140 Hz band-pass, global-mean interpolation of artifact-contaminated channels, common average reference.
-- The interpolated channels are not identified in the release, so `status` is `good` for every channel and does not mark them.
+- The interpolated channels are not explicitly labeled in the upstream release, so 30 practically-zero channels (likely the interpolated ones) were identified by per-channel RMS and marked `status="bad"` with `status_description="practically zero in all epochs"` (see "Practically-Zero Channels" below; 482 good / 30 bad).
 - Electrodes: 8 x 8 platinum-iridium grid, 2 mm contacts, 5 mm spacing. For patients with several grids the authors selected one. Contact coordinates are not released.
 - Sampling rate: neither the acquisition rate nor the rate of the deposited arrays is stated. The 500 Hz used here is inferred from where the authors' filter band edges fall in the spectrum (`code/probe_wu.py`).
 - Units are not stated, so `units` is `n/a` in the channels files.
