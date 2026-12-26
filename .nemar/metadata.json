@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks",
-  "description": "A derivative BIDS iEEG dataset of intraoperative high-density electrocorticography recorded during a cued finger-movement task in 8 glioma patients undergoing awake craniotomy. Four patients had glioma infiltrating motor cortex and four did not. The recordings accompany a study on biophysically constrained learning from healthy neural priors to improve motor decoding in pathological cortical networks.",
-  "methods_description": "Intraoperative ECoG was recorded with 8x8 platinum-iridium grids (2 mm contacts, 5 mm spacing) at West China Hospital while patients performed cued thumb, index, pinky flexion or multifinger grasp (5 repetitions each). The authors applied 50/100 Hz notch filtering, 4-140 Hz band-pass, global-mean interpolation of artifact channels, common average referencing, and 10 s epoching. Broadband data were converted to BrainVision format.",
+  "description": "Derivative BIDS iEEG dataset of intraoperative high-density electrocorticography recorded during a cued finger-movement task in 8 glioma patients undergoing awake craniotomy. Four patients had glioma infiltrating the motor cortex and four did not. The recordings are preprocessed (filtered, re-referenced, epoched) and accompany a study on biophysically constrained learning from healthy neural priors for motor decoding in pathological cortical networks.",
+  "methods_description": "Intraoperative ECoG was recorded with an 8x8 platinum-iridium grid (2 mm contacts, 5 mm spacing) at West China Hospital during awake craniotomy. Patients performed cued thumb, index, pinky flexion or multifinger grasp, 5 repetitions each. The authors applied 50/100 Hz notch filtering, 4-140 Hz band-pass filtering, interpolation of artifact-contaminated channels, common average reference, and 10 s epoching. The data were converted to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -58,9 +58,6 @@
     },
     {
       "term": "awake craniotomy"
-    },
-    {
-      "term": "brain-computer interface"
     }
   ],
   "related_identifiers": [
@@ -104,5 +101,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4b6b1edc14f9e5c33f3e7dde59d8f9b52dd790ec41875377db649006ccffb5a0"
+  "source_hash": "e5d71aaecc5cbfd18be511afea4de7c587af1bc2100fd8dc8672834af5d12565"
 }
