@@ -1,3 +1,6 @@
+1.0.8	2026-12-26
+	- Added canonical Zenodo URL to SourceDatasets[0].
+
 1.0.7	2026-12-20
 	- Wrote byte-exact official NEMAR CC-BY-4.0 LICENSE and pinned SourceDatasets[0].Version to 2026-05-24.
 	- Replaced hardcoded cluster/login paths and stale dataset Name in code/ with placeholders in place (zero deletions).
