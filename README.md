@@ -53,3 +53,14 @@ Yihan Wu, Yuan Yang, Jiayuan He (2026). "Dataset from: Biophysically Constrained
 - `sub-01/` to `sub-08/`: one BrainVision recording each (`.eeg`, `.vhdr`, `.vmrk`) with its sidecar, channels, events, electrodes and coordinate system files.
 - `code/`: conversion scripts.
 - `derivatives/neuralreport/`: automated quality-control summary.
+
+## Practically-Zero Channels (Bad Channel Marking)
+
+Thirty of the 512 iEEG channels (across sub-01 through sub-06) contain practically zero signal in all 20 epochs (RMS `2.6e-7` to `7.5e-5`, compared with `> 3.6` for active channels) and are probably the channels that the original authors interpolated. They were identified by computing per-channel RMS across the full BrainVision `.eeg` recordings and are marked `status="bad"` with `status_description="practically zero in all epochs"` in each subject's `*_channels.tsv` file (leaving 482 good channels and 30 bad channels across the 8 subjects):
+
+- `sub-01` (1): `G05`
+- `sub-02` (7): `G37`, `G18`, `G14`, `G13`, `G12`, `G59`, `G08`
+- `sub-03` (8): `G22`, `G51`, `G07`, `G06`, `G05`, `G63`, `G03`, `G02`
+- `sub-04` (2): `G28`, `G56`
+- `sub-05` (10): `G14`, `G32`, `G46`, `G45`, `G37`, `G38`, `G39`, `G40`, `G61`, `G60`
+- `sub-06` (2): `G05`, `G50`

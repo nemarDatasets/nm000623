@@ -1,65 +1,65 @@
-name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	description
-G01	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 1 of the 8x8 grid (source channel index 0); units not stated in the release
-G02	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 2 of the 8x8 grid (source channel index 1); units not stated in the release
-G03	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 3 of the 8x8 grid (source channel index 2); units not stated in the release
-G04	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 4 of the 8x8 grid (source channel index 3); units not stated in the release
-G05	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 5 of the 8x8 grid (source channel index 4); units not stated in the release
-G06	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 6 of the 8x8 grid (source channel index 5); units not stated in the release
-G07	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 7 of the 8x8 grid (source channel index 6); units not stated in the release
-G08	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 8 of the 8x8 grid (source channel index 7); units not stated in the release
-G09	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 9 of the 8x8 grid (source channel index 8); units not stated in the release
-G10	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 10 of the 8x8 grid (source channel index 9); units not stated in the release
-G11	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 11 of the 8x8 grid (source channel index 10); units not stated in the release
-G12	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 12 of the 8x8 grid (source channel index 11); units not stated in the release
-G13	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 13 of the 8x8 grid (source channel index 12); units not stated in the release
-G14	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 14 of the 8x8 grid (source channel index 13); units not stated in the release
-G15	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 15 of the 8x8 grid (source channel index 14); units not stated in the release
-G16	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 16 of the 8x8 grid (source channel index 15); units not stated in the release
-G17	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 17 of the 8x8 grid (source channel index 16); units not stated in the release
-G18	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 18 of the 8x8 grid (source channel index 17); units not stated in the release
-G19	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 19 of the 8x8 grid (source channel index 18); units not stated in the release
-G20	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 20 of the 8x8 grid (source channel index 19); units not stated in the release
-G21	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 21 of the 8x8 grid (source channel index 20); units not stated in the release
-G22	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 22 of the 8x8 grid (source channel index 21); units not stated in the release
-G23	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 23 of the 8x8 grid (source channel index 22); units not stated in the release
-G24	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 24 of the 8x8 grid (source channel index 23); units not stated in the release
-G25	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 25 of the 8x8 grid (source channel index 24); units not stated in the release
-G26	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 26 of the 8x8 grid (source channel index 25); units not stated in the release
-G27	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 27 of the 8x8 grid (source channel index 26); units not stated in the release
-G28	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 28 of the 8x8 grid (source channel index 27); units not stated in the release
-G29	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 29 of the 8x8 grid (source channel index 28); units not stated in the release
-G30	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 30 of the 8x8 grid (source channel index 29); units not stated in the release
-G31	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 31 of the 8x8 grid (source channel index 30); units not stated in the release
-G32	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 32 of the 8x8 grid (source channel index 31); units not stated in the release
-G33	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 33 of the 8x8 grid (source channel index 32); units not stated in the release
-G34	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 34 of the 8x8 grid (source channel index 33); units not stated in the release
-G35	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 35 of the 8x8 grid (source channel index 34); units not stated in the release
-G36	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 36 of the 8x8 grid (source channel index 35); units not stated in the release
-G37	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 37 of the 8x8 grid (source channel index 36); units not stated in the release
-G38	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 38 of the 8x8 grid (source channel index 37); units not stated in the release
-G39	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 39 of the 8x8 grid (source channel index 38); units not stated in the release
-G40	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 40 of the 8x8 grid (source channel index 39); units not stated in the release
-G41	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 41 of the 8x8 grid (source channel index 40); units not stated in the release
-G42	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 42 of the 8x8 grid (source channel index 41); units not stated in the release
-G43	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 43 of the 8x8 grid (source channel index 42); units not stated in the release
-G44	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 44 of the 8x8 grid (source channel index 43); units not stated in the release
-G45	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 45 of the 8x8 grid (source channel index 44); units not stated in the release
-G46	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 46 of the 8x8 grid (source channel index 45); units not stated in the release
-G47	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 47 of the 8x8 grid (source channel index 46); units not stated in the release
-G48	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 48 of the 8x8 grid (source channel index 47); units not stated in the release
-G49	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 49 of the 8x8 grid (source channel index 48); units not stated in the release
-G50	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 50 of the 8x8 grid (source channel index 49); units not stated in the release
-G51	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 51 of the 8x8 grid (source channel index 50); units not stated in the release
-G52	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 52 of the 8x8 grid (source channel index 51); units not stated in the release
-G53	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 53 of the 8x8 grid (source channel index 52); units not stated in the release
-G54	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 54 of the 8x8 grid (source channel index 53); units not stated in the release
-G55	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 55 of the 8x8 grid (source channel index 54); units not stated in the release
-G56	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 56 of the 8x8 grid (source channel index 55); units not stated in the release
-G57	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 57 of the 8x8 grid (source channel index 56); units not stated in the release
-G58	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 58 of the 8x8 grid (source channel index 57); units not stated in the release
-G59	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 59 of the 8x8 grid (source channel index 58); units not stated in the release
-G60	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 60 of the 8x8 grid (source channel index 59); units not stated in the release
-G61	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 61 of the 8x8 grid (source channel index 60); units not stated in the release
-G62	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 62 of the 8x8 grid (source channel index 61); units not stated in the release
-G63	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 63 of the 8x8 grid (source channel index 62); units not stated in the release
-G64	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 64 of the 8x8 grid (source channel index 63); units not stated in the release
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	description	status_description
+G01	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 1 of the 8x8 grid (source channel index 0); units not stated in the release	n/a
+G02	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 2 of the 8x8 grid (source channel index 1); units not stated in the release	n/a
+G03	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 3 of the 8x8 grid (source channel index 2); units not stated in the release	n/a
+G04	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 4 of the 8x8 grid (source channel index 3); units not stated in the release	n/a
+G05	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 5 of the 8x8 grid (source channel index 4); units not stated in the release	n/a
+G06	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 6 of the 8x8 grid (source channel index 5); units not stated in the release	n/a
+G07	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 7 of the 8x8 grid (source channel index 6); units not stated in the release	n/a
+G08	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 8 of the 8x8 grid (source channel index 7); units not stated in the release	n/a
+G09	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 9 of the 8x8 grid (source channel index 8); units not stated in the release	n/a
+G10	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 10 of the 8x8 grid (source channel index 9); units not stated in the release	n/a
+G11	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 11 of the 8x8 grid (source channel index 10); units not stated in the release	n/a
+G12	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 12 of the 8x8 grid (source channel index 11); units not stated in the release	n/a
+G13	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 13 of the 8x8 grid (source channel index 12); units not stated in the release	n/a
+G14	ECOG	n/a	4	140	500.0	common average	grid8x8	bad	contact 14 of the 8x8 grid (source channel index 13); units not stated in the release	practically zero in all epochs
+G15	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 15 of the 8x8 grid (source channel index 14); units not stated in the release	n/a
+G16	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 16 of the 8x8 grid (source channel index 15); units not stated in the release	n/a
+G17	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 17 of the 8x8 grid (source channel index 16); units not stated in the release	n/a
+G18	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 18 of the 8x8 grid (source channel index 17); units not stated in the release	n/a
+G19	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 19 of the 8x8 grid (source channel index 18); units not stated in the release	n/a
+G20	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 20 of the 8x8 grid (source channel index 19); units not stated in the release	n/a
+G21	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 21 of the 8x8 grid (source channel index 20); units not stated in the release	n/a
+G22	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 22 of the 8x8 grid (source channel index 21); units not stated in the release	n/a
+G23	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 23 of the 8x8 grid (source channel index 22); units not stated in the release	n/a
+G24	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 24 of the 8x8 grid (source channel index 23); units not stated in the release	n/a
+G25	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 25 of the 8x8 grid (source channel index 24); units not stated in the release	n/a
+G26	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 26 of the 8x8 grid (source channel index 25); units not stated in the release	n/a
+G27	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 27 of the 8x8 grid (source channel index 26); units not stated in the release	n/a
+G28	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 28 of the 8x8 grid (source channel index 27); units not stated in the release	n/a
+G29	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 29 of the 8x8 grid (source channel index 28); units not stated in the release	n/a
+G30	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 30 of the 8x8 grid (source channel index 29); units not stated in the release	n/a
+G31	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 31 of the 8x8 grid (source channel index 30); units not stated in the release	n/a
+G32	ECOG	n/a	4	140	500.0	common average	grid8x8	bad	contact 32 of the 8x8 grid (source channel index 31); units not stated in the release	practically zero in all epochs
+G33	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 33 of the 8x8 grid (source channel index 32); units not stated in the release	n/a
+G34	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 34 of the 8x8 grid (source channel index 33); units not stated in the release	n/a
+G35	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 35 of the 8x8 grid (source channel index 34); units not stated in the release	n/a
+G36	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 36 of the 8x8 grid (source channel index 35); units not stated in the release	n/a
+G37	ECOG	n/a	4	140	500.0	common average	grid8x8	bad	contact 37 of the 8x8 grid (source channel index 36); units not stated in the release	practically zero in all epochs
+G38	ECOG	n/a	4	140	500.0	common average	grid8x8	bad	contact 38 of the 8x8 grid (source channel index 37); units not stated in the release	practically zero in all epochs
+G39	ECOG	n/a	4	140	500.0	common average	grid8x8	bad	contact 39 of the 8x8 grid (source channel index 38); units not stated in the release	practically zero in all epochs
+G40	ECOG	n/a	4	140	500.0	common average	grid8x8	bad	contact 40 of the 8x8 grid (source channel index 39); units not stated in the release	practically zero in all epochs
+G41	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 41 of the 8x8 grid (source channel index 40); units not stated in the release	n/a
+G42	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 42 of the 8x8 grid (source channel index 41); units not stated in the release	n/a
+G43	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 43 of the 8x8 grid (source channel index 42); units not stated in the release	n/a
+G44	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 44 of the 8x8 grid (source channel index 43); units not stated in the release	n/a
+G45	ECOG	n/a	4	140	500.0	common average	grid8x8	bad	contact 45 of the 8x8 grid (source channel index 44); units not stated in the release	practically zero in all epochs
+G46	ECOG	n/a	4	140	500.0	common average	grid8x8	bad	contact 46 of the 8x8 grid (source channel index 45); units not stated in the release	practically zero in all epochs
+G47	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 47 of the 8x8 grid (source channel index 46); units not stated in the release	n/a
+G48	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 48 of the 8x8 grid (source channel index 47); units not stated in the release	n/a
+G49	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 49 of the 8x8 grid (source channel index 48); units not stated in the release	n/a
+G50	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 50 of the 8x8 grid (source channel index 49); units not stated in the release	n/a
+G51	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 51 of the 8x8 grid (source channel index 50); units not stated in the release	n/a
+G52	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 52 of the 8x8 grid (source channel index 51); units not stated in the release	n/a
+G53	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 53 of the 8x8 grid (source channel index 52); units not stated in the release	n/a
+G54	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 54 of the 8x8 grid (source channel index 53); units not stated in the release	n/a
+G55	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 55 of the 8x8 grid (source channel index 54); units not stated in the release	n/a
+G56	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 56 of the 8x8 grid (source channel index 55); units not stated in the release	n/a
+G57	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 57 of the 8x8 grid (source channel index 56); units not stated in the release	n/a
+G58	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 58 of the 8x8 grid (source channel index 57); units not stated in the release	n/a
+G59	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 59 of the 8x8 grid (source channel index 58); units not stated in the release	n/a
+G60	ECOG	n/a	4	140	500.0	common average	grid8x8	bad	contact 60 of the 8x8 grid (source channel index 59); units not stated in the release	practically zero in all epochs
+G61	ECOG	n/a	4	140	500.0	common average	grid8x8	bad	contact 61 of the 8x8 grid (source channel index 60); units not stated in the release	practically zero in all epochs
+G62	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 62 of the 8x8 grid (source channel index 61); units not stated in the release	n/a
+G63	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 63 of the 8x8 grid (source channel index 62); units not stated in the release	n/a
+G64	ECOG	n/a	4	140	500.0	common average	grid8x8	good	contact 64 of the 8x8 grid (source channel index 63); units not stated in the release	n/a
