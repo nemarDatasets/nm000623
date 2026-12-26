@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks",
-  "description": "Intraoperative high-density electrocorticography (64-contact 8x8 grid) recorded during awake craniotomy for glioma in 8 patients, 4 with tumors infiltrating the motor cortex and 4 without. Participants performed cued thumb, index and pinky flexion and multifinger grasp, with 5 repetitions each. The data accompany a study on biophysically constrained learning from healthy neural priors to improve motor decoding in pathological cortical networks.",
-  "methods_description": "Intraoperative hd-ECoG was recorded with one 64-contact grid per patient at West China Hospital. The authors applied 50/100 Hz notch filtering, 4-140 Hz FIR band-pass filtering, global-mean interpolation of artefact channels and common average reference. Each patient contributes 20 epochs of 10 s. The broadband signal is stored as epoched BrainVision files, with an inferred sampling rate of 500 Hz.",
+  "description": "A derivative BIDS iEEG dataset of intraoperative high-density electrocorticography recorded during a cued finger-movement task in 8 glioma patients undergoing awake craniotomy. Four patients had glioma infiltrating motor cortex and four did not. The recordings accompany a study on biophysically constrained learning from healthy neural priors to improve motor decoding in pathological cortical networks.",
+  "methods_description": "Intraoperative ECoG was recorded with 8x8 platinum-iridium grids (2 mm contacts, 5 mm spacing) at West China Hospital while patients performed cued thumb, index, pinky flexion or multifinger grasp (5 repetitions each). The authors applied 50/100 Hz notch filtering, 4-140 Hz band-pass, global-mean interpolation of artifact channels, common average referencing, and 10 s epoching. Broadband data were converted to BrainVision format.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Yihan Wu": {
       "orcid": "0000-0003-2856-3203",
@@ -115,12 +115,13 @@
   },
   "keywords": [
     {
+      "term": "electrocorticography"
+    },
+    {
       "term": "iEEG"
     },
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "term": "motor decoding"
     },
     {
       "term": "Glioma",
@@ -128,18 +129,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D005910"
     },
     {
-      "term": "Motor Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
-    },
-    {
       "term": "finger movement"
     },
     {
-      "term": "motor decoding"
+      "term": "awake craniotomy"
     },
     {
-      "term": "awake craniotomy"
+      "term": "brain-computer interface"
     }
   ],
   "related_identifiers": [
@@ -183,5 +179,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c461a6f96932737e7a18e1358be04978faeee824e9906c67674a153855539a0a"
+  "source_hash": "4b6b1edc14f9e5c33f3e7dde59d8f9b52dd790ec41875377db649006ccffb5a0"
 }
