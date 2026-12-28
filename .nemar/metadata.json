@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks",
-  "description": "Intraoperative high-density electrocorticography (ECoG) recorded during a cued finger-movement task in 8 glioma patients undergoing awake craniotomy at West China Hospital. Four patients had glioma infiltrating the motor cortex and four did not. The data are the authors' preprocessed, epoched broadband (4-140 Hz) recordings, converted to BIDS iEEG format. They accompany a study on biophysically constrained learning from healthy neural priors to improve motor decoding in pathological cortical networks.",
-  "methods_description": "Intraoperative ECoG was recorded with 8 x 8 platinum-iridium grids (2 mm contacts, 5 mm spacing) during awake craniotomy. Patients followed visual cues to perform thumb flexion, index finger flexion, pinky finger flexion or a multifinger grasp, with 5 repetitions each. The authors applied 50/100 Hz notch filtering, a 4-140 Hz band-pass, global-mean interpolation of artifact-contaminated channels and common average referencing, then segmented the signals into 10 s epochs. The sampling rate of 500 Hz was inferred from the filter band edges.",
+  "description": "Preprocessed intraoperative high-density electrocorticography (ECoG) recordings from 8 patients undergoing awake craniotomy for glioma at West China Hospital. Four patients had glioma infiltrating the motor cortex and four did not. Patients performed a cued finger-movement task (thumb, index, pinky flexion, multifinger grasp). The data support research on motor decoding in pathological cortical networks using biophysically constrained learning from healthy neural priors.",
+  "methods_description": "Intraoperative ECoG was recorded with 8x8 platinum-iridium grids (2 mm contacts, 5 mm spacing) during awake craniotomy. The authors applied 50/100 Hz notch filtering, 4-140 Hz band-pass filtering, interpolation of artifact-contaminated channels, common average referencing, and segmentation into 10 s epochs. The broadband data were converted to BIDS BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -40,20 +40,16 @@
   },
   "keywords": [
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "term": "electrocorticography"
     },
     {
       "term": "iEEG"
     },
     {
-      "term": "Glioma",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005910"
+      "term": "motor decoding"
     },
     {
-      "term": "motor decoding"
+      "term": "glioma"
     },
     {
       "term": "finger movement"
@@ -95,7 +91,7 @@
     "ieeg"
   ],
   "sizes": [
-    "195 MB (25 files)"
+    "195 MB (17 files)"
   ],
   "formats": [
     ".eeg",
@@ -108,5 +104,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "55bffcc0d8d8bf9b7952d516b3c7f5d3bdee9ee182df0ce395e4507c5d0553c0"
+  "source_hash": "ec240051194d46fca5b36d66b6120e75cf12db1bd2a3df8df9c1016a7a1842ea"
 }
