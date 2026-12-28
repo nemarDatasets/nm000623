@@ -34,5 +34,6 @@
   "Version": "1.0.9",
   "EthicsApprovals": [
     "This study was conducted in strict accordance with the Declaration of Helsinki and was approved by the Institutional Review Board of West China Hospital, Sichuan University (approval no. 2023-1231). All participants provided written informed consent before enrollment."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000623"
 }
