@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000623-blue)](https://doi.org/10.82901/nemar.nm000623)
+
 # Dataset from: Biophysically Constrained Learning from Healthy Neural Priors Improves Motor Decoding in Pathological Cortical Networks
 
 This is a derivative (preprocessed) BIDS iEEG dataset: the authors filtered, re-referenced and epoched the signals before release. It contains 8 participants and 8 recordings (one per participant, 64 channels, 500 Hz, 0.444 h in total) of intraoperative high-density electrocorticography (ECoG) during a cued finger-movement task (`task-fingermovement`).
